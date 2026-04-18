@@ -597,11 +597,11 @@ a{
     top: 0;
     background-color: #0077b6;
     opacity: .8;
+    transition: all 1s;
 }
 .child1_plan:hover:after,.child2_plan:hover:after,.child3_plan:hover:after{
     height: 100%;
     opacity: 0.3;
-    transition: all 1s;
 }
 .circle1_plan, .circle2_plan , .circle3_Plan{
     width: 130px;
@@ -859,6 +859,9 @@ li{
 .child1_title,.child2_title,.child3_title{
     margin: 20px;
     color: #03045e;
+}
+.news_child1:hover .child1_title,.news_child2:hover .child2_title,.news_child3:hover .child3_title{
+    color: rgb(108, 189, 229);
 }
 .news_pra{
     font-size: 18px;
